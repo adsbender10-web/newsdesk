@@ -1,0 +1,23 @@
+node_modules/
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+reports/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets. Never commit.
+.env
+.env.*
+!.env.example
+
+# Machine-specific pnpm store location
+.npmrc
+
+.vercel
+.DS_Store
+
+# Local tool settings
+.claude/
